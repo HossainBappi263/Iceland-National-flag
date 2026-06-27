@@ -1,0 +1,54 @@
+.iceland{
+    width: 400px;
+    height: 250px;
+    background-color: rgb(11, 11, 114);
+    margin: 0 auto;
+    position: relative;
+}
+.logo{
+    width: 400px;
+    height: 40px;
+    background-color: white;
+    top: 50%; left: 50%;
+    position: absolute;   
+    transform: translate(-50%,-50%);
+}
+.logoone{
+    width: 400px;
+    height: 30px;
+    background-color: rgb(214, 15, 15);
+    top: 50%; left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+}
+ .flg {
+    width: 40px;
+    height: 250px;
+    background-color: white;
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-230%, -50%);
+}
+.flgone{
+    width: 30px;
+    height: 250px;
+    background-color: rgb(214, 15, 15);
+    top: 50%; left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+}
+
+
+   .crosline {
+    width: 80px;
+    height: 30px;
+    background-color: rgb(214, 15, 15);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, 367%);
+}
+h1{
+    text-align: center;
+    color: teal;
+}
